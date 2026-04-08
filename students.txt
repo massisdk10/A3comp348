@@ -1,0 +1,10 @@
+4021001|Alice|Johnson|alice.johnson@example.com|514-555-0101
+4021002|Brian|Smith|brian.smith@example.com|514-555-0102
+4021003|Clara|Nguyen|clara.nguyen@example.com|514-555-0103
+4021004|David|Martinez|david.martinez@example.com|514-555-0104
+4021005|Emma|Brown|emma.brown@example.com|514-555-0105
+4021006|Farid|Khan|farid.khan@example.com|514-555-0106
+4021007|Grace|Lee|grace.lee@example.com|514-555-0107
+4021008|Hugo|Dubois|hugo.dubois@example.com|514-555-0108
+4021009|Isabella|Rossi|isabella.rossi@example.com|514-555-0109
+4021010|Jack|Wilson|jack.wilson@example.com|514-555-0110

@@ -1,0 +1,6 @@
+2001|COMP|248|3|Introduction to Programming
+2002|COMP|249|3|Object-Oriented Programming II
+2003|COMP|352|3|Data Structures and Algorithms
+2004|COMP|346|3|Operating Systems
+2005|MATH|204|3|Linear Algebra I
+2006|MATH|203|3|Discrete Mathematics
